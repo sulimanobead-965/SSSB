@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أمانة هيئة الرقابة الشرعية</title>
+<meta name="description" content="عرض تعريفي بدور أمانة هيئة الرقابة الشرعية ومهامها ومنظومة عملها">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700;800&display=swap">
+<style>
+html,body{margin:0;height:100%;background:#1C1E21;overflow:hidden;font-family:'Noto Kufi Arabic',Tahoma,Arial,sans-serif}
+#viewport{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#stage{width:1920px;height:1080px;flex-shrink:0;position:relative;transform-origin:center center}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;display:none}
+#stage>section.on{display:block}
+#stage>section.on.center{display:flex}
+section{direction:rtl;font-family:'Noto Kufi Arabic',Tahoma,Arial,sans-serif;padding:128px;background:#FDFDFC;color:#23272B}
+section.red{background:#B3122B;color:#FFF8F8}
+h1,h2,h3,p{margin:0}
+.edge{position:absolute;right:0;top:0;width:28px;height:1080px;background:#C8102E}
+.eyebrow{font-size:28px;font-weight:700;color:#C8102E}
+.red .eyebrow{color:#FFE1E5}
+h1.hero{font-size:96px;font-weight:800;line-height:1.15;color:#23272B;margin-top:20px}
+.lead{font-size:36px;color:#5B6066;margin-top:24px;line-height:1.4}
+.bar{width:140px;height:8px;background:#C8102E;margin-top:36px}
+h2.title{font-size:64px;font-weight:800;line-height:1.15;color:#23272B}
+.sub{font-size:28px;color:#5B6066;margin-top:12px}
+.ico{width:104px;height:104px;flex-shrink:0;border-radius:24px;background:#FBEAEC;display:flex;align-items:center;justify-content:center;box-shadow:-8px 8px 0 #F1C9CF}
+.ico svg{width:60px;height:60px}
+.ico.gy{background:#ECEDEF;box-shadow:-8px 8px 0 #D5D7DA}
+.ico.solid{background:#C8102E;box-shadow:-10px 10px 0 #8E0B20}
+.ico.lg{width:180px;height:180px;border-radius:40px}
+.ico.lg svg{width:100px;height:100px}
+.ico.sm{width:64px;height:64px;border-radius:16px;box-shadow:-5px 5px 0 #F1C9CF}
+.ico.sm.gy{box-shadow:-5px 5px 0 #D5D7DA}
+.ico.sm svg{width:38px;height:38px}
+.art{position:absolute;left:110px;bottom:100px;display:grid;grid-template-columns:repeat(2,240px);gap:24px}
+.flow{display:flex;align-items:center;justify-content:space-between;margin-top:44px}
+.node{width:380px;display:flex;flex-direction:column;align-items:center;gap:22px}
+.node h3{font-size:36px;font-weight:800;color:#23272B;text-align:center}
+.link{width:300px;height:40px}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:44px}
+.card{background:#F4F4F5;border-radius:24px;padding:32px;display:flex;gap:32px;align-items:flex-start}
+.card h3{font-size:36px;font-weight:800;color:#23272B;line-height:1.2}
+.card p{font-size:28px;line-height:1.5;color:#5B6066;margin-top:10px}
+.card .num{color:#C8102E;margin-left:12px}
+.gy-group .card .num{color:#4A4F55}
+.groups{display:flex;flex-direction:column;gap:32px;margin-top:36px}
+.group{display:inline-block;font-size:24px;font-weight:700;padding:6px 22px;border-radius:999px;background:#FBEAEC;color:#8E0B20}
+.gy-group .group{background:#ECEDEF;color:#33373C}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:14px}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:12px}
+.stage{border-top:8px solid #A7AAAE;padding-top:18px}
+.stage-head{display:flex;gap:18px;align-items:center}
+.stage h3{font-size:32px;font-weight:800;line-height:1.15;color:#23272B}
+.stage p{font-size:24px;line-height:1.5;color:#5B6066;margin-top:12px}
+.s2{border-top-color:#7A7F85}
+.s3{border-top-color:#3A3E43}
+.s4{border-top-color:#C8102E}
+.quote{font-size:64px;font-weight:800;line-height:1.35;color:#FFFFFF;margin-top:32px;width:1500px}
+.quote-sub{font-size:36px;color:#F8D3D8;margin-top:40px}
+.center{display:flex;flex-direction:column;justify-content:center}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+@keyframes pop{from{opacity:0;transform:translateY(-60px)}}
+.rise{animation:rise .6s ease-out both}
+.pop{animation:pop .55s ease-out both}
+.d1{animation-delay:.1s}
+.d2{animation-delay:.25s}
+.d3{animation-delay:.4s}
+.d4{animation-delay:.55s}
+.d5{animation-delay:.7s}
+.late{animation:rise .3s ease-out 1.2s both}
+.fragment{opacity:0;transform:translateY(30px);transition:opacity .5s ease-out,transform .5s ease-out}
+.fragment.visible{opacity:1;transform:none}
+.i3d{width:132px;height:132px;object-fit:contain;flex-shrink:0}
+.i3d.lg{width:240px;height:240px}
+.i3d.sm{width:84px;height:84px}
+.climb{position:relative;width:1664px;height:440px}
+.climb-path{position:absolute;left:0;top:0}
+.steps{position:absolute;left:0;top:0;width:1664px;height:440px;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;align-items:end}
+.step{display:flex;flex-direction:column;align-items:center}
+.step-img{width:240px;height:240px;position:relative}
+.plat{width:260px;height:64px;margin-top:-36px}
+.st1{padding-bottom:0}
+.st2{padding-bottom:55px}
+.st3{padding-bottom:110px}
+.st4{padding-bottom:165px}
+.badge{width:56px;height:56px;flex-shrink:0;border-radius:50%;background:#E6E7E9;color:#23272B;font-size:28px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.s2 .badge{background:#C3C6CA}
+.s3 .badge{background:#3A3E43;color:#FFFFFF}
+.s4 .badge{background:#C8102E;color:#FFFFFF}
+
+#bar{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:rgba(35,39,43,.88);color:#fff;border-radius:999px;padding:6px 10px;font-size:15px;z-index:5;direction:ltr}
+#bar button{display:flex;align-items:center;justify-content:center;background:none;border:0;color:#fff;font-size:22px;width:40px;height:40px;border-radius:50%;cursor:pointer}
+#bar button:hover{background:rgba(255,255,255,.12)}
+#count{min-width:56px;text-align:center;font-variant-numeric:tabular-nums}
+#progress{position:fixed;top:0;right:0;height:4px;background:#C8102E;transition:width .3s;z-index:5}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="viewport"><div id="stage">
+<section id="cover" lang="ar" dir="rtl" data-transition="fade">
+<div class="edge"></div>
+<p class="eyebrow rise">عرض تعريفي</p>
+<h1 class="hero rise d1">أمانة هيئة الرقابة الشرعية</h1>
+<div class="bar rise d3"></div>
+<div class="art">
+<img class="i3d lg pop d2" src="assets/scale.webp" alt="رسم ثلاثي الأبعاد: ميزان">
+<img class="i3d lg pop d3" src="assets/book.webp" alt="رسم ثلاثي الأبعاد: كتاب مفتوح بشريط علامة">
+<img class="i3d lg pop d4" src="assets/bank.webp" alt="رسم ثلاثي الأبعاد: مبنى بنك بأعمدة">
+<img class="i3d lg pop d5" src="assets/stamp.webp" alt="رسم ثلاثي الأبعاد: مستند عليه ختم اعتماد">
+</div>
+
+</section>
+
+<section id="role" lang="ar" dir="rtl" data-transition="push">
+<h2 class="title" style="width:1675px;min-height:188px;box-sizing:border-box;flex:0 0 auto">الدور المحوري لأمانة الهيئة</h2>
+<div class="flow">
+<div class="node rise d1"><img class="i3d lg" src="assets/scale.webp" alt="رسم ثلاثي الأبعاد: ميزان"><h3>الهيئة الشرعية</h3></div>
+<svg class="link rise d3" viewBox="0 0 300 40" aria-label="سهم في الاتجاهين"><defs><marker id="ah1" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A7F85"/></marker></defs><line x1="20" y1="20" x2="280" y2="20" stroke="#7A7F85" stroke-width="4" stroke-dasharray="12 9" marker-start="url(#ah1)" marker-end="url(#ah1)"/><circle class="late" r="9" fill="#C8102E"><animateMotion path="M40,20 L260,20 L40,20" dur="2.4s" begin="1.2s" repeatCount="3" fill="freeze"/></circle></svg>
+<div class="node pop d2"><img class="i3d lg" src="assets/clipboard.webp" alt="رسم ثلاثي الأبعاد: لوح مهام عليه قائمة"><h3>أمانة الهيئة</h3></div>
+<svg class="link rise d3" viewBox="0 0 300 40" aria-label="سهم في الاتجاهين"><defs><marker id="ah2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A7F85"/></marker></defs><line x1="20" y1="20" x2="280" y2="20" stroke="#7A7F85" stroke-width="4" stroke-dasharray="12 9" marker-start="url(#ah2)" marker-end="url(#ah2)"/><circle class="late" r="9" fill="#C8102E"><animateMotion path="M40,20 L260,20 L40,20" dur="2.4s" begin="1.2s" repeatCount="3" fill="freeze"/></circle></svg>
+<div class="node rise d1"><img class="i3d lg" src="assets/bank.webp" alt="رسم ثلاثي الأبعاد: مبنى بنك بأعمدة"><h3>إدارات البنك</h3></div>
+</div>
+<div class="cards2">
+<div class="card fragment"><img class="i3d" src="assets/hub.webp" alt="رسم ثلاثي الأبعاد: شبكة تنسيق مترابطة"><div><h3>الإدارة والتنسيق</h3><p>الإشراف على سير أعمال الأمانة، وتنظيم التواصل والمراسلات والموضوعات الواردة.</p></div></div>
+<div class="card fragment"><img class="i3d" src="assets/shield.webp" alt="رسم ثلاثي الأبعاد: درع عليه علامة صح"><div><h3>الدعم الشرعي والمؤسسي</h3><p>تهيئة الملفات والدراسات والقرارات بما يدعم أعمال الهيئة ولجنتها التنفيذية.</p></div></div>
+</div>
+
+</section>
+
+<section id="tasks-a" lang="ar" dir="rtl" data-transition="push">
+<h2 class="title" style="width:1674px;min-height:219px;box-sizing:border-box;flex:0 0 auto">مهام الأمانة: الاجتماعات والقرارات</h2>
+<div class="groups">
+<div class="rise d1"><span class="group">إدارة الاجتماعات والموضوعات</span>
+<div class="row">
+<div class="card fragment"><img class="i3d" src="assets/calendar.webp" alt="رسم ثلاثي الأبعاد: تقويم مكتبي عليه موعد"><div><h3><span class="num">01</span>تنظيم الاجتماعات</h3><p>إعداد الجدول السنوي المقترح، والمشاركة في إعداد جداول الأعمال وحضور الاجتماعات.</p></div></div>
+<div class="card fragment"><img class="i3d" src="assets/docsearch.webp" alt="رسم ثلاثي الأبعاد: مستند وعدسة مكبرة"><div><h3><span class="num">02</span>مراجعة الطلبات</h3><p>استقبال الاستفسارات والعقود والمذكرات، ومراجعتها وتجهيز المعلومات والمستندات اللازمة.</p></div></div>
+</div></div>
+<div class="gy-group rise d2"><span class="group">القرارات الشرعية والتواصل</span>
+<div class="row">
+<div class="card fragment"><img class="i3d" src="assets/loop.webp" alt="رسم ثلاثي الأبعاد: سهمان دائريان حول علامة صح"><div><h3><span class="num">03</span>المتابعة والإبلاغ</h3><p>متابعة القرارات والموضوعات المعلقة، وإعادة عرض ما يلزم، والتنسيق مع الإدارات المعنية.</p></div></div>
+<div class="card fragment"><img class="i3d" src="assets/archive.webp" alt="رسم ثلاثي الأبعاد: صندوق أرشيف فيه ملفات"><div><h3><span class="num">04</span>التوثيق والأرشفة</h3><p>الإشراف على إصدار الفتاوى والقرارات وفهرستها وأرشفتها وتيسير الرجوع إليها.</p></div></div>
+</div></div>
+</div>
+
+</section>
+
+<section id="tasks-b" lang="ar" dir="rtl" data-transition="push">
+<h2 class="title" style="width:1682px;min-height:211px;box-sizing:border-box;flex:0 0 auto">مهام الأمانة: التقارير والبحوث</h2>
+<div class="groups">
+<div class="rise d1"><span class="group">التقارير والزكاة</span>
+<div class="row">
+<div class="card fragment"><img class="i3d" src="assets/report.webp" alt="رسم ثلاثي الأبعاد: تقرير عليه رسم بياني صاعد"><div><h3><span class="num">05</span>التقارير المؤسسية</h3><p>الإشراف على التقرير السنوي للأمانة، والتقارير الدورية والسنوية لمجلس الإدارة والجمعية العامة.</p></div></div>
+<div class="card fragment"><img class="i3d" src="assets/coins.webp" alt="رسم ثلاثي الأبعاد: أكوام من العملات"><div><h3><span class="num">06</span>متابعة الزكاة</h3><p>متابعة احتساب الزكاة للبنك وشركاته التابعة وصناديقه.</p></div></div>
+</div></div>
+<div class="gy-group rise d2"><span class="group">البحوث والإصدارات والأنشطة</span>
+<div class="row">
+<div class="card fragment"><img class="i3d" src="assets/book.webp" alt="رسم ثلاثي الأبعاد: كتاب مفتوح بشريط علامة"><div><h3><span class="num">07</span>البحوث والإصدارات</h3><p>إعداد الدراسات الشرعية المطلوبة، والإعداد لنشر كتاب الهيئة ومراجعاته والتعاقدات المتعلقة به.</p></div></div>
+<div class="card fragment"><img class="i3d" src="assets/event.webp" alt="رسم ثلاثي الأبعاد: متحدث على منصة ومعه مشاركان"><div><h3><span class="num">08</span>الفعاليات والتكليفات</h3><p>المشاركة في تنظيم الندوات والمؤتمرات، ومتابعة التكليفات الصادرة من الجهات المختصة.</p></div></div>
+</div></div>
+</div>
+
+</section>
+
+<section id="workflow" lang="ar" dir="rtl" data-transition="fade">
+<h2 class="title" style="width:1675px;min-height:167px;box-sizing:border-box;flex:0 0 auto">منظومة العمل المتكاملة</h2>
+<div class="climb">
+<svg class="climb-path rise d5" width="1664" height="440" viewBox="0 0 1664 440" aria-label="مسار متصاعد يربط المراحل الأربع"><path d="M1468,165 Q1256,100 1044,110 Q832,45 620,55 Q408,-5 196,4" fill="none" stroke="#A7AAAE" stroke-width="4" stroke-dasharray="12 10"/><circle class="late" r="13" fill="#C8102E"><animateMotion path="M1468,165 Q1256,100 1044,110 Q832,45 620,55 Q408,-5 196,4" dur="3s" begin="1.2s" fill="freeze"/></circle></svg>
+<div class="steps">
+<div class="step st1 pop d1"><img class="i3d step-img" src="assets/inbox.webp" alt="رسم ثلاثي الأبعاد: صندوق وارد يصله مستند"><svg class="plat" width="260" height="64" viewBox="0 0 260 64" aria-label="منصة"><ellipse cx="130" cy="38" rx="120" ry="22" fill="#C9CBCE"/><ellipse cx="130" cy="28" rx="120" ry="22" fill="#E6E7E9"/></svg></div>
+<div class="step st2 pop d2"><img class="i3d step-img" src="assets/screen.webp" alt="رسم ثلاثي الأبعاد: شاشة عرض عليها رسوم بيانية"><svg class="plat" width="260" height="64" viewBox="0 0 260 64" aria-label="منصة"><ellipse cx="130" cy="38" rx="120" ry="22" fill="#9A9EA3"/><ellipse cx="130" cy="28" rx="120" ry="22" fill="#C3C6CA"/></svg></div>
+<div class="step st3 pop d3"><img class="i3d step-img" src="assets/loop.webp" alt="رسم ثلاثي الأبعاد: سهمان دائريان حول علامة صح"><svg class="plat" width="260" height="64" viewBox="0 0 260 64" aria-label="منصة"><ellipse cx="130" cy="38" rx="120" ry="22" fill="#4F5459"/><ellipse cx="130" cy="28" rx="120" ry="22" fill="#7A7F85"/></svg></div>
+<div class="step st4 pop d4"><img class="i3d step-img" src="assets/stamp.webp" alt="رسم ثلاثي الأبعاد: مستند عليه ختم اعتماد"><svg class="plat" width="260" height="64" viewBox="0 0 260 64" aria-label="منصة"><ellipse cx="130" cy="38" rx="120" ry="22" fill="#C8102E"/><ellipse cx="130" cy="28" rx="120" ry="22" fill="#E35B6A"/></svg></div>
+</div>
+</div>
+<div class="stages">
+<div class="stage fragment"><div class="stage-head"><span class="badge">1</span><h3>استقبال الطلبات ومراجعتها</h3></div><p>02 مراجعة الطلبات</p></div>
+<div class="stage s2 fragment"><div class="stage-head"><span class="badge">2</span><h3>التهيئة والعرض على الهيئة</h3></div><p>01 تنظيم الاجتماعات<br>07 البحوث والإصدارات</p></div>
+<div class="stage s3 fragment"><div class="stage-head"><span class="badge">3</span><h3>متابعة القرارات والتنسيق</h3></div><p>03 المتابعة والإبلاغ<br>06 متابعة الزكاة<br>08 الفعاليات والتكليفات</p></div>
+<div class="stage s4 fragment"><div class="stage-head"><span class="badge">4</span><h3>التوثيق والتقارير والمتابعة</h3></div><p>04 التوثيق والأرشفة<br>05 التقارير المؤسسية</p></div>
+</div>
+
+</section>
+
+<section id="statement" class="red center" lang="ar" dir="rtl" data-transition="fade">
+<p class="eyebrow rise">الخلاصة</p>
+<p class="quote rise d1" style="font-style:normal;line-height:1.15;letter-spacing:0;text-transform:none" data-fit="grow">حلقة وصل تضمن انتظام العمل الشرعي، من استقبال الطلب حتى توثيق القرار وتنفيذه&nbsp;</p>
+
+</section>
+
+</div></div>
+<nav id="bar" aria-label="التنقل بين الشرائح"><button id="prev" aria-label="الشريحة السابقة"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button><span id="count" aria-live="polite"></span><button id="next" aria-label="التالي"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button id="fs" aria-label="ملء الشاشة"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></nav>
+<script>
+const S=[...document.querySelectorAll('#stage>section')],stage=document.getElementById('stage');
+let i=0,f=0;
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='scale('+k+')';}
+function frags(){return [...S[i].querySelectorAll('.fragment')];}
+function show(n,end){
+  S[i].classList.remove('on');i=Math.max(0,Math.min(S.length-1,n));
+  const s=S[i];s.classList.add('on');
+  const fr=frags();fr.forEach(e=>e.classList.toggle('visible',!!end));f=end?fr.length:0;
+  s.querySelectorAll('svg').forEach(v=>{try{v.setCurrentTime(0)}catch(e){}});
+  document.getElementById('count').textContent=(i+1)+' / '+S.length;
+  document.getElementById('progress').style.width=((i+1)/S.length*100)+'%';
+  history.replaceState(null,'','#'+(i+1));
+}
+function next(){const fr=frags();if(f<fr.length){fr[f++].classList.add('visible');}else if(i<S.length-1)show(i+1);}
+function prev(){const fr=frags();if(f>0){fr[--f].classList.remove('visible');}else if(i>0)show(i-1,true);}
+addEventListener('keydown',e=>{
+  if(['ArrowLeft','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next();}
+  else if(['ArrowRight','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev();}
+  else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1,true);
+  else if(e.key==='f')toggleFs();
+});
+document.getElementById('next').onclick=next;document.getElementById('prev').onclick=prev;
+function toggleFs(){if(!document.fullscreenElement)document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();else document.exitFullscreen();}
+document.getElementById('fs').onclick=toggleFs;
+document.getElementById('viewport').addEventListener('click',e=>{next();});
+let x0=null;addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){dx>0?next():prev();}x0=null;});
+addEventListener('resize',fit);fit();
+const h=parseInt(location.hash.slice(1));show(h>0?h-1:0);
+</script>
+</body>
+</html>
