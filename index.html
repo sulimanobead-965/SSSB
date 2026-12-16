@@ -8,13 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700;800&display=swap">
 <style>
-html,body{margin:0;height:100%;background:#1C1E21;overflow:hidden;font-family:'Noto Kufi Arabic',Tahoma,Arial,sans-serif}
+html,body{margin:0;height:100%;background:#E9EAEC;overflow:hidden;font-family:'Noto Kufi Arabic',Tahoma,Arial,sans-serif}
 #viewport{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
 #stage{width:1920px;height:1080px;flex-shrink:0;position:relative;transform-origin:center center}
 #stage>section{position:absolute;inset:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;display:none}
 #stage>section.on{display:block}
 #stage>section.on.center{display:flex}
-section{direction:rtl;font-family:'Noto Kufi Arabic',Tahoma,Arial,sans-serif;padding:128px;background:#FDFDFC;color:#23272B}
+section{direction:rtl;font-family:'Noto Kufi Arabic',Tahoma,Arial,sans-serif;padding:128px;background:#FAFAFA;color:#23272B}
 section.red{background:#B3122B;color:#FFF8F8}
 h1,h2,h3,p{margin:0}
 .edge{position:absolute;right:0;top:0;width:28px;height:1080px;background:#C8102E}
@@ -40,7 +40,7 @@ h2.title{font-size:64px;font-weight:800;line-height:1.15;color:#23272B}
 .node h3{font-size:36px;font-weight:800;color:#23272B;text-align:center}
 .link{width:300px;height:40px}
 .cards2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:44px}
-.card{background:#F4F4F5;border-radius:24px;padding:32px;display:flex;gap:32px;align-items:flex-start}
+.card{background:#FFFFFF;border:2px solid #EEEEF0;box-shadow:0 8px 0 #E6E7E9;border-radius:28px;padding:32px;display:flex;gap:32px;align-items:flex-start}
 .card h3{font-size:36px;font-weight:800;color:#23272B;line-height:1.2}
 .card p{font-size:28px;line-height:1.5;color:#5B6066;margin-top:10px}
 .card .num{color:#C8102E;margin-left:12px}
@@ -89,6 +89,14 @@ h2.title{font-size:64px;font-weight:800;line-height:1.15;color:#23272B}
 .s2 .badge{background:#C3C6CA}
 .s3 .badge{background:#3A3E43;color:#FFFFFF}
 .s4 .badge{background:#C8102E;color:#FFFFFF}
+.hl{color:#C8102E}
+.frame{position:absolute;border:3px solid #ECECEE;border-radius:64px}
+.f1{top:-130px;right:-90px;width:380px;height:300px}
+.f2{bottom:-150px;left:-110px;width:380px;height:320px}
+.cover-bg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.cover-title{position:absolute;left:128px;top:330px;width:760px}
+.cover-title h1{font-size:104px;font-weight:800;line-height:1.25;color:#4A4F55;margin:0}
+.cover-title .sub2{font-size:44px;font-weight:500;color:#C8102E;margin-top:28px}
 
 #bar{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:rgba(35,39,43,.88);color:#fff;border-radius:999px;padding:6px 10px;font-size:15px;z-index:5;direction:ltr}
 #bar button{display:flex;align-items:center;justify-content:center;background:none;border:0;color:#fff;font-size:22px;width:40px;height:40px;border-radius:50%;cursor:pointer}
@@ -102,21 +110,17 @@ h2.title{font-size:64px;font-weight:800;line-height:1.15;color:#23272B}
 <div id="progress"></div>
 <div id="viewport"><div id="stage">
 <section id="cover" lang="ar" dir="rtl" data-transition="fade">
-<div class="edge"></div>
-<p class="eyebrow rise">عرض تعريفي</p>
-<h1 class="hero rise d1">أمانة هيئة الرقابة الشرعية</h1>
-<div class="bar rise d3"></div>
-<div class="art">
-<img class="i3d lg pop d2" src="assets/scale.webp" alt="رسم ثلاثي الأبعاد: ميزان">
-<img class="i3d lg pop d3" src="assets/book.webp" alt="رسم ثلاثي الأبعاد: كتاب مفتوح بشريط علامة">
-<img class="i3d lg pop d4" src="assets/bank.webp" alt="رسم ثلاثي الأبعاد: مبنى بنك بأعمدة">
-<img class="i3d lg pop d5" src="assets/stamp.webp" alt="رسم ثلاثي الأبعاد: مستند عليه ختم اعتماد">
+<img class="cover-bg" src="assets/cover.jpg" alt="رسم ثلاثي الأبعاد لمنصة بيضاء تجمع ميزانًا ومبنى بنك ومستندات وعملات ودرعًا، موصولة ببعضها">
+<div class="cover-title">
+<h1 class="rise d1">أمانة هيئة<br><span class="hl">الرقابة الشرعية</span></h1>
+<p class="sub2 rise d2">عرض تعريفي</p>
 </div>
 
 </section>
 
 <section id="role" lang="ar" dir="rtl" data-transition="push">
-<h2 class="title" style="width:1675px;min-height:188px;box-sizing:border-box;flex:0 0 auto">الدور المحوري لأمانة الهيئة</h2>
+<div class="frame f1"></div><div class="frame f2"></div>
+<h2 class="title" style="width:1675px;min-height:188px;box-sizing:border-box;flex:0 0 auto">الدور المحوري <span class="hl">لأمانة الهيئة</span></h2>
 <div class="flow">
 <div class="node rise d1"><img class="i3d lg" src="assets/scale.webp" alt="رسم ثلاثي الأبعاد: ميزان"><h3>الهيئة الشرعية</h3></div>
 <svg class="link rise d3" viewBox="0 0 300 40" aria-label="سهم في الاتجاهين"><defs><marker id="ah1" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A7F85"/></marker></defs><line x1="20" y1="20" x2="280" y2="20" stroke="#7A7F85" stroke-width="4" stroke-dasharray="12 9" marker-start="url(#ah1)" marker-end="url(#ah1)"/><circle class="late" r="9" fill="#C8102E"><animateMotion path="M40,20 L260,20 L40,20" dur="2.4s" begin="1.2s" repeatCount="3" fill="freeze"/></circle></svg>
@@ -132,7 +136,8 @@ h2.title{font-size:64px;font-weight:800;line-height:1.15;color:#23272B}
 </section>
 
 <section id="tasks-a" lang="ar" dir="rtl" data-transition="push">
-<h2 class="title" style="width:1674px;min-height:219px;box-sizing:border-box;flex:0 0 auto">مهام الأمانة: الاجتماعات والقرارات</h2>
+<div class="frame f1"></div><div class="frame f2"></div>
+<h2 class="title" style="width:1674px;min-height:219px;box-sizing:border-box;flex:0 0 auto">مهام الأمانة: <span class="hl">الاجتماعات والقرارات</span></h2>
 <div class="groups">
 <div class="rise d1"><span class="group">إدارة الاجتماعات والموضوعات</span>
 <div class="row">
@@ -149,7 +154,8 @@ h2.title{font-size:64px;font-weight:800;line-height:1.15;color:#23272B}
 </section>
 
 <section id="tasks-b" lang="ar" dir="rtl" data-transition="push">
-<h2 class="title" style="width:1682px;min-height:211px;box-sizing:border-box;flex:0 0 auto">مهام الأمانة: التقارير والبحوث</h2>
+<div class="frame f1"></div><div class="frame f2"></div>
+<h2 class="title" style="width:1682px;min-height:211px;box-sizing:border-box;flex:0 0 auto">مهام الأمانة: <span class="hl">التقارير والبحوث</span></h2>
 <div class="groups">
 <div class="rise d1"><span class="group">التقارير والزكاة</span>
 <div class="row">
@@ -166,7 +172,8 @@ h2.title{font-size:64px;font-weight:800;line-height:1.15;color:#23272B}
 </section>
 
 <section id="workflow" lang="ar" dir="rtl" data-transition="fade">
-<h2 class="title" style="width:1675px;min-height:167px;box-sizing:border-box;flex:0 0 auto">منظومة العمل المتكاملة</h2>
+<div class="frame f1"></div><div class="frame f2"></div>
+<h2 class="title" style="width:1675px;min-height:167px;box-sizing:border-box;flex:0 0 auto">منظومة العمل <span class="hl">المتكاملة</span></h2>
 <div class="climb">
 <svg class="climb-path rise d5" width="1664" height="440" viewBox="0 0 1664 440" aria-label="مسار متصاعد يربط المراحل الأربع"><path d="M1468,165 Q1256,100 1044,110 Q832,45 620,55 Q408,-5 196,4" fill="none" stroke="#A7AAAE" stroke-width="4" stroke-dasharray="12 10"/><circle class="late" r="13" fill="#C8102E"><animateMotion path="M1468,165 Q1256,100 1044,110 Q832,45 620,55 Q408,-5 196,4" dur="3s" begin="1.2s" fill="freeze"/></circle></svg>
 <div class="steps">
